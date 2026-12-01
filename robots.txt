@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://satya-exp8-0eb627.netlify.app/sitemap.xml
